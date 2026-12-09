@@ -52,7 +52,7 @@ export async function getUserAccounts() {
 
     return { success: true, data: serializedAccounts };
   } catch (error) {
-    throw new Error(error.message);
+    throw error;
   }
 }
 
@@ -99,7 +99,7 @@ export async function createAccount(data) {
     revalidatePath("/dashboard");
     return { success: true, data: serializedAccount };
   } catch (error) {
-    throw new Error(error.message);
+    throw error;
   }
 }
 
