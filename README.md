@@ -2,6 +2,8 @@
 
 An AI-powered personal finance management web app built with Next.js. It helps users track accounts and transactions, manage budgets, scan receipts with AI, and receive automated insights and alerts.
 
+**Live Demo:** https://finance-app-v3rc.vercel.app/
+
 ## Features
 
 - **Authentication & user management** – Secure sign-in/sign-up and protected routes using Clerk.
